@@ -1,0 +1,46 @@
+dispute_text,category,severity,resolution
+"My landlord refuses to return my security deposit after I vacated the house",Rental,Medium,Mediation
+"My employer has not paid my salary for two months",Employment,High,Legal Consultation
+"My online purchase arrived damaged and the seller refuses a refund",Consumer,Medium,Refund
+"My neighbour plays loud music every night disturbing my family",Neighbour,Low,Mediation
+"My company terminated my employment without providing notice",Employment,High,Legal Consultation
+"A contractor accepted payment but failed to complete the agreed construction work",Contract,High,Negotiation
+"My landlord increased the rent without informing me in advance",Rental,Medium,Mediation
+"A seller delivered a completely different product from what I ordered",Consumer,Medium,Replacement
+"My business partner refuses to share the agreed profits",Business,High,Arbitration
+"My neighbour has blocked the common pathway to my house",Neighbour,Medium,Mediation
+"A service provider charged me for services that were never delivered",Consumer,Medium,Refund
+"My employer is refusing to provide my pending salary after resignation",Employment,High,Legal Consultation
+"My landlord refuses to repair a leaking roof despite repeated requests",Rental,Medium,Mediation
+"The property owner is attempting to evict me without following the rental agreement",Rental,High,Legal Consultation
+"My landlord deducted unreasonable cleaning charges from my deposit",Rental,Medium,Negotiation
+"The owner refuses to provide a written rental agreement",Rental,Low,Negotiation
+"My landlord entered my rented property without permission",Rental,Medium,Mediation
+"The property owner refuses to address serious water supply problems",Rental,High,Mediation
+"My employer is forcing me to work overtime without agreed compensation",Employment,Medium,Negotiation
+"My company has withheld my performance bonus without explanation",Employment,Medium,Mediation
+"My manager is denying my approved leave without a valid reason",Employment,Low,Mediation
+"My employer has failed to provide my employment experience certificate",Employment,Low,Negotiation
+"My company is not following the agreed terms of my employment contract",Employment,High,Legal Consultation
+"The online seller refuses to honour the advertised warranty",Consumer,Medium,Replacement
+"I was charged twice for the same online transaction",Consumer,Medium,Refund
+"The company refuses to cancel a service subscription despite my request",Consumer,Low,Refund
+"The product I received is counterfeit according to its description",Consumer,High,Refund
+"The courier company damaged my package during delivery and refuses compensation",Consumer,Medium,Negotiation
+"My neighbour's tree branches are damaging my property",Neighbour,Medium,Mediation
+"My neighbour repeatedly parks their vehicle in my designated parking space",Neighbour,Low,Negotiation
+"Construction work from the neighbouring property is causing damage to my wall",Neighbour,High,Mediation
+"My neighbour is dumping waste near my residential property",Neighbour,Medium,Mediation
+"My neighbour refuses to contribute to shared maintenance expenses",Neighbour,Low,Negotiation
+"A vendor failed to deliver the materials specified in our signed agreement",Contract,High,Negotiation
+"The contractor abandoned the project after receiving an advance payment",Contract,High,Legal Consultation
+"A service agreement was terminated without following its cancellation terms",Contract,Medium,Negotiation
+"The supplier repeatedly delivers goods later than the agreed schedule",Contract,Medium,Mediation
+"A client refuses to pay for completed work despite accepting the deliverables",Contract,High,Arbitration
+"The contractor used materials different from those specified in the agreement",Contract,High,Negotiation
+"My business partner refuses to provide financial statements",Business,High,Arbitration
+"A business partner is making major decisions without consulting other partners",Business,Medium,Mediation
+"My company has not received payment from a business client",Business,High,Negotiation
+"A supplier unexpectedly changed the agreed wholesale prices",Business,Medium,Negotiation
+"My business partner is using shared company resources for personal purposes",Business,High,Arbitration
+"A business collaboration ended without settling the agreed expenses",Business,Medium,Mediation
